@@ -10,10 +10,10 @@ This repository is dedicated to player bug reports and feature suggestions (game
 
 ## 如何回報或許願 / How to Submit
 
-1. **先搜尋現有議題**：開新單前請先在 [Issues](https://github.com/hideheart/runepaw/issues) 搜尋是否已有相同回報；如果已有相同議題，直接點 👍 表示支持即可，投票數會幫助我們決定優先順序！
+1. **先搜尋現有議題**：開新單前請先在 [Issues](https://github.com/hideheart/runepaw-feedback/issues) 搜尋是否已有相同回報；如果已有相同議題，直接點 👍 表示支持即可，投票數會幫助我們決定優先順序！
 2. **選擇對應表單開單**：
-   - 🐛 **[回報 Bug / Report a Bug](https://github.com/hideheart/runepaw/issues/new?template=bug_report.yml)**：畫面異常、技能／戰鬥異常、卡點、連線問題、翻譯錯誤等。
-   - ✨ **[新功能許願 / Feature Request](https://github.com/hideheart/runepaw/issues/new?template=feature_request.yml)**：新玩法、系統優化、介面操作便利性建議等。
+   - 🐛 **[回報 Bug / Report a Bug](https://github.com/hideheart/runepaw-feedback/issues/new?template=bug_report.yml)**：畫面異常、技能／戰鬥異常、卡點、連線問題、翻譯錯誤等。
+   - ✨ **[新功能許願 / Feature Request](https://github.com/hideheart/runepaw-feedback/issues/new?template=feature_request.yml)**：新玩法、系統優化、介面操作便利性建議等。
 3. **保護個人隱私**：請勿在公開 Issue 中張貼個人密碼、電子郵件或其他私密資訊。
 
 ---

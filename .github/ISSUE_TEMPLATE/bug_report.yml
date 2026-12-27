@@ -1,0 +1,73 @@
+name: "🐛 Bug 回報 / Bug Report"
+description: "回報遊戲中的異常、錯誤、卡點、連線或翻譯問題 / Report a bug or issue in Runepaw Online"
+title: "[Bug] "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感謝您協助回報問題！請盡量提供詳細的重現步驟，這能幫助我們更快修復。
+        Thank you for reporting! Clear reproduction steps help us fix issues much faster.
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: "問題分類 / Category"
+      options:
+        - "戰鬥與技能 / Combat & Skills"
+        - "地圖、移動與卡點 / Map & Movement"
+        - "NPC、任務與系統 / NPC, Quests & Systems"
+        - "裝備、卡片與道具 / Equipment, Cards & Items"
+        - "公會、市集與多人連線 / Guild, Market & Multiplayer"
+        - "畫面、特效與效能 / Visuals, VFX & Performance"
+        - "音效與音樂 / Audio & Music"
+        - "語言與翻譯 / Localization & Text"
+        - "其他 / Other"
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: "遊玩環境 / Platform & Browser"
+      description: "請填寫裝置與瀏覽器（例如：macOS Chrome、iPhone Safari、Windows Edge）"
+      placeholder: "例如：Windows 11 / Chrome 130"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "問題描述 / What happened?"
+      description: "請簡述您遇到的異常狀況。"
+      placeholder: "例如：在櫻花花田施放某技能後角色無法移動..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "重現步驟 / Steps to Reproduce"
+      description: "請一步一步說明怎麼觸發這個問題。"
+      placeholder: |
+        1. 前往 ... 地圖
+        2. 使用 ... 技能或與 ... 互動
+        3. 觀察到 ... 異常
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "預期結果 / Expected Behavior"
+      description: "您原本預期應該會發生什麼？"
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: "補充資訊與截圖 / Additional Context & Screenshots"
+      description: "可附上所在分流（CH #1 / #2）、地圖名稱、職業、大概發生時間，或直接拖曳截圖至此（請勿包含個人私密資料）。"
+    validations:
+      required: false

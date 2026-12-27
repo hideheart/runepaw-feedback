@@ -1,0 +1,49 @@
+name: "✨ 新功能許願 / Feature Request"
+description: "建議新玩法、系統優化或體驗改善 / Suggest a new feature or improvement for Runepaw Online"
+title: "[Feature] "
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        歡迎分享你對《符爪物語》的點子與許願！大家也可以在喜歡的提案下按 👍 投票。
+        We love hearing your ideas for Runepaw Online! Feel free to upvote existing ideas with 👍.
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: "建議類型 / Category"
+      options:
+        - "新地圖、副本或挑戰玩法 / Maps, Dungeons & Gameplay"
+        - "職業、技能與數值平衡 / Classes, Skills & Balance"
+        - "裝備、卡片與收藏系統 / Equipment, Cards & Collectibles"
+        - "公會、市集與社交互動 / Guild, Market & Social"
+        - "介面與操作便利性（QoL）/ UI & Quality of Life"
+        - "美術、特效、音樂與氛圍 / Art, VFX, Audio & Atmosphere"
+        - "其他 / Other"
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: "想解決的問題或動機 / Problem or Motivation"
+      description: "目前遊玩時遇到什麼不便，或是為什麼希望加入這個功能？"
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "建議的玩法或設計 / Proposed Feature"
+      description: "請描述您心目中這個功能應該怎麼運作。"
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: "補充想法 / Additional Context"
+      description: "任何額外細節、參考靈感或示意圖。"
+    validations:
+      required: false
